@@ -1,0 +1,16 @@
+Practical 30
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc
+
+Concept Used:
+Strings are character arrays ending in a null character. string.h provides functions to process them, and a do-while loop with switch builds the menu.
+
+Explanation:
+The string.h header provides functions such as strlen() for the length, strcat() for joining, strcpy() for copying and strcmp() for comparing strings. Since strrev() is not part of standard C, a reverse() function is written. The menu is repeated in a do-while loop until the user selects Exit.
+
+Program File: Practical_30.c

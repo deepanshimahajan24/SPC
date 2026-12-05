@@ -1,0 +1,16 @@
+Practical 4
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a C program to take user input of name, age and marks in three subjects, and print the details in a formatted way
+
+Concept Used:
+Variables hold input data of a particular type. scanf() reads values into their addresses, and format specifiers control how printf() shows them.
+
+Explanation:
+The scanf() function reads values entered by the user and stores them in variables, and printf() displays them using format specifiers such as %d for int, %f for float and %s for strings. The program reads the name, age and marks in three subjects and prints the details along with the total and percentage.
+
+Program File: Practical_4.c

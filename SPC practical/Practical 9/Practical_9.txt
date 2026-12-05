@@ -1,0 +1,16 @@
+Practical 9
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + 1/2 at², (iii) T = 2*a + √b + 9c, (iv) H = √(b² + p²)
+
+Concept Used:
+C evaluates expressions by operator precedence and associativity. Library functions such as sqrt() in math.h handle operations like square roots.
+
+Explanation:
+Mathematical formulae are written in C using arithmetic operators, keeping operator precedence in mind. The square root is calculated with the sqrt() function from math.h. The program reads the values and evaluates V = u + at, S = ut + 1/2 at^2, T = 2a + sqrt(b) + 9c and H = sqrt(b^2 + p^2).
+
+Program File: Practical_9.c

@@ -1,0 +1,16 @@
+Practical 29
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To implement in C a program to store the information of five employees using both concepts, i.e. array of structure and array within structure
+
+Concept Used:
+A structure may contain an array as a member, and structures may form an array. Together they store several values for each of many employees.
+
+Explanation:
+The program combines two ideas: an array of structure (e[5]) stores the records of five employees, and an array within the structure (salary[3]) stores the salary of three months for each employee. The average salary is then calculated and displayed in a table.
+
+Program File: Practical_29.c

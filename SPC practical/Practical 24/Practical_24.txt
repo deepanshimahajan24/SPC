@@ -1,0 +1,16 @@
+Practical 24
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To create a program to multiply two matrices using multi-dimensional arrays
+
+Concept Used:
+Matrices are stored as two-dimensional arrays. Three nested loops multiply each row of the first matrix with each column of the second.
+
+Explanation:
+Two matrices are multiplied using three nested loops: C[i][j] is the sum of A[i][k] * B[k][j] for all k. The number of columns of the first matrix must be equal to the number of rows of the second matrix. Here two 3 x 3 matrices are multiplied.
+
+Program File: Practical_24.c

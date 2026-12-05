@@ -1,0 +1,16 @@
+Practical 5
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To declare variables of different types (int, float, char) and constants, assign values and print them. Experiment with naming conventions and scope
+
+Concept Used:
+Variables can change during execution, but constants cannot. Meaningful names improve readability, and scope decides where a name can be used.
+
+Explanation:
+A variable is a named memory location whose type decides the kind of value it stores, and a constant is a value that cannot change. Names must start with a letter or underscore and cannot be keywords. A variable declared inside a block is local to that block, while a global variable can be used anywhere in the file.
+
+Program File: Practical_5.c

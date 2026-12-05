@@ -1,0 +1,16 @@
+Practical 8
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a program using the ternary operator to find the maximum of three numbers. Perform type casting between int, float and char types
+
+Concept Used:
+The ternary operator chooses between two values based on a condition. Type casting converts data from one type to another, automatically or manually.
+
+Explanation:
+The ternary operator (condition ? value1 : value2) is a short form of if-else, and nesting it finds the largest of three numbers. Type casting converts a value from one data type to another, either implicitly by the compiler or explicitly using the (type) operator.
+
+Program File: Practical_8.c

@@ -1,0 +1,16 @@
+Practical 10
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks
+
+Concept Used:
+Decision statements control which code runs. An else-if ladder checks ranges in order, while switch-case matches a value against fixed labels.
+
+Explanation:
+An if-else-if ladder tests conditions one after another and runs the block of the first true condition. A switch statement selects one of many cases by comparing a value. The program finds the grade from the marks using the ladder and displays the remark using switch.
+
+Program File: Practical_10.c

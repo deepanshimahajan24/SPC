@@ -1,0 +1,16 @@
+Practical 25
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To use the array concept to find the transpose of a matrix
+
+Concept Used:
+Transposing swaps the rows and columns of a matrix. Nested loops copy the element at position [i][j] to position [j][i] in another array.
+
+Explanation:
+The transpose of a matrix is obtained by interchanging its rows and columns, so the element a[i][j] becomes t[j][i]. A matrix of order r x c becomes a matrix of order c x r.
+
+Program File: Practical_25.c

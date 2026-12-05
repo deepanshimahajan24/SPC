@@ -1,0 +1,16 @@
+Practical 12
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To create a program to check whether a number is Armstrong or not using a for loop
+
+Concept Used:
+A for loop combines initialisation, condition and update in one line. The % operator extracts the last digit, and / removes it from the number.
+
+Explanation:
+An Armstrong number is a number that is equal to the sum of its digits, each raised to the power of the number of digits (for example 153 = 1^3 + 5^3 + 3^3). The program counts the digits, extracts each digit using % and / inside for loops, and compares the sum with the number.
+
+Program File: Practical_12.c

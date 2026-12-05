@@ -1,0 +1,16 @@
+Practical 16
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a program to print the following patterns: (a) left-aligned triangle of stars and (b) right-aligned triangle of stars, each of 6 rows
+
+Concept Used:
+In nested loops, the inner loop runs completely for each pass of the outer loop. This lets us control the rows, spaces and symbols of a pattern.
+
+Explanation:
+Patterns are printed using nested loops, where the outer loop controls the rows and the inner loop controls the columns. Pattern (a) prints i stars in row i, and pattern (b) first prints n - i spaces so that the stars are aligned to the right.
+
+Program File: Practical_16.c

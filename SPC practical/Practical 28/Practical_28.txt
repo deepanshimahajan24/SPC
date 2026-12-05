@@ -1,0 +1,16 @@
+Practical 28
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To create a program to add two complex numbers using the concept of structures in C
+
+Concept Used:
+A structure can represent a complex number with real and imaginary members. It can be passed to a function and returned from it like any value.
+
+Explanation:
+A complex number has a real and an imaginary part, so a structure with two float members is used to represent it. The add() function receives two structures, adds the real and imaginary parts separately and returns the result as a structure.
+
+Program File: Practical_28.c

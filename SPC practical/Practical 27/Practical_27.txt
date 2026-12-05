@@ -1,0 +1,16 @@
+Practical 27
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To create a program to add two distances in inch and feet using the concept of structures
+
+Concept Used:
+Structures keep related measurements together. Corresponding members are added separately, and inches of 12 or more are carried over into feet.
+
+Explanation:
+A structure Distance with the members feet and inch is used to store a length. The two distances are added member by member, and if the inches become 12 or more, 12 inches are converted into 1 foot.
+
+Program File: Practical_27.c

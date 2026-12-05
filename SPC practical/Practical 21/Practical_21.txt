@@ -1,0 +1,16 @@
+Practical 21
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To experiment with auto, static, register and extern variables
+
+Concept Used:
+A storage class sets the scope and lifetime of a variable. auto is local, static keeps its value, register asks for speed, and extern links globals.
+
+Explanation:
+Storage classes decide the scope, lifetime and default value of a variable. An auto variable is created on each call, a static variable keeps its value between calls, a register variable is stored in a CPU register for fast access, and an extern variable refers to a global variable defined elsewhere.
+
+Program File: Practical_21.c

@@ -1,0 +1,16 @@
+Practical 3
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in the code
+
+Concept Used:
+Preprocessor directives run before compilation. #include adds header files, and #define creates constants and macros that are replaced as text.
+
+Explanation:
+Preprocessor directives begin with # and are processed before compilation. #define creates symbolic constants and function-like macros, which are replaced by their values wherever they are used, while #include adds the header file stdio.h. Comments do not affect the output of the program.
+
+Program File: Practical_3.c

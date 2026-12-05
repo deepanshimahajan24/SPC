@@ -1,0 +1,16 @@
+Practical 7
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To implement a program to perform arithmetic, relational, logical, assignment, increment/decrement and bitwise operations. Display the results clearly
+
+Concept Used:
+Operators perform actions on operands. Arithmetic ones calculate, relational and logical ones test conditions, and bitwise ones work on single bits.
+
+Explanation:
+C provides arithmetic (+ - * / %), relational (> < ==), logical (&& || !), assignment (= += -=), increment/decrement (++ --) and bitwise (& | ^ ~ << >>) operators. The program reads two integers and displays the result of each group of operators.
+
+Program File: Practical_7.c

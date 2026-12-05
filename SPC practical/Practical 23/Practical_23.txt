@@ -1,0 +1,16 @@
+Practical 23
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To practice a program in which an array of integers is given, find all duplicates in the array
+
+Concept Used:
+Duplicates are found by comparing each array element with those after it. A second array records visited positions so no value is counted twice.
+
+Explanation:
+To find duplicates, every element is compared with the elements after it. The visited array marks the elements that are already counted so that each duplicate value is displayed only once along with the number of times it occurs.
+
+Program File: Practical_23.c

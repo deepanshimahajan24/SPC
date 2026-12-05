@@ -1,0 +1,16 @@
+Practical 26
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To implement a structure for student details. Store multiple students in an array and display their information
+
+Concept Used:
+A structure is a user-defined type that groups related data of different types. An array of structures holds many records, accessed with the dot operator.
+
+Explanation:
+A structure groups variables of different types under one name. An array of structures stores the records of many students, and each member is accessed using the dot operator, for example s[i].name. The program reads three students and displays their details in a table.
+
+Program File: Practical_26.c

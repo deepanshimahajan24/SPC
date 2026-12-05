@@ -1,0 +1,16 @@
+Practical 6
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations
+
+Concept Used:
+Data types set the kind and size of values stored. Modifiers such as short, long and unsigned change the range, and sizeof gives the size in bytes.
+
+Explanation:
+Data types such as char, int, float and double decide how much memory a variable uses. Modifiers like short, long and unsigned change the size or range of a type. The sizeof operator returns the size in bytes, and the program also performs basic arithmetic operations.
+
+Program File: Practical_6.c

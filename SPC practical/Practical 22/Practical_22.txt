@@ -1,0 +1,16 @@
+Practical 22
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition
+
+Concept Used:
+An array stores values of one type in adjacent memory, accessed by index. One index suits a list, and two indices represent rows and columns.
+
+Explanation:
+An array stores several values of the same type in consecutive memory locations, accessed by an index starting from 0. The program stores the marks of five students and finds the total, average, highest and lowest marks. A two-dimensional array is used to add two 3 x 3 matrices element by element.
+
+Program File: Practical_22.c

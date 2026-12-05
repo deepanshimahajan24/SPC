@@ -1,0 +1,16 @@
+Practical 19
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a program to display prime numbers between intervals using a function
+
+Concept Used:
+Functions divide a program into reusable blocks. A function can take parameters and return a result, such as whether a given number is prime.
+
+Explanation:
+A user-defined function groups a block of code under a name and can be called many times. The function isPrime() returns 1 if a number is prime and 0 otherwise. The program calls it for every number between the given limits and prints the prime numbers.
+
+Program File: Practical_19.c

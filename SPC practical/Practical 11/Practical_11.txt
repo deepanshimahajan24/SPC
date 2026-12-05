@@ -1,0 +1,16 @@
+Practical 11
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To create a program using a while loop to print the sum of first n natural numbers
+
+Concept Used:
+A while loop is an entry-controlled loop that repeats while its condition is true. A counter advances each time, and a variable keeps the total.
+
+Explanation:
+A while loop repeats a block of statements as long as its condition is true, and the condition is checked before every iteration. The program adds the numbers 1 to n one by one in the variable sum and prints the final total.
+
+Program File: Practical_11.c

@@ -1,0 +1,16 @@
+Practical 2
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a simple C program to print "Hello, C!" on the screen, include comments, experiment with the main() function and basic syntax, and compile and run the program
+
+Concept Used:
+Every C program begins execution at main(). The printf() function displays output, while comments describe the code and are ignored by the compiler.
+
+Explanation:
+Every C program starts executing from the main() function. Comments are ignored by the compiler and are written using // for a single line or /* */ for several lines. The program prints a message using printf() and ends with return 0.
+
+Program File: Practical_2.c

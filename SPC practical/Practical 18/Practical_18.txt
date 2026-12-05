@@ -1,0 +1,16 @@
+Practical 18
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use of break, continue and goto in a loop
+
+Concept Used:
+Jump statements change the normal flow. break exits a loop, continue skips to the next pass, and goto moves control to a labelled statement.
+
+Explanation:
+The program prints the first 10 Fibonacci numbers and the sum of even numbers up to N. The continue statement skips the rest of the current iteration, break leaves the loop completely, and goto transfers control to a labelled statement.
+
+Program File: Practical_18.c

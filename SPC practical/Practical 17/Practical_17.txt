@@ -1,0 +1,16 @@
+Practical 17
+Subject: Structured Programming Concepts (26CSE0105)
+Name: Deepanshi Mahajan
+Roll No.: 2610990235
+Group: G10
+
+Aim:
+To write a program to print the following pattern: a 6 x 6 number pattern in which row i contains the multiples of i (1 2 3 4 5 6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36)
+
+Concept Used:
+Nested loops produce a grid of rows and columns. The product of the two loop counters gives each value, and a field width keeps columns aligned.
+
+Explanation:
+In this pattern row i contains the multiples of i, so the value printed at row i and column j is i * j. Two nested for loops are used, and the width specifier %-4d keeps the numbers aligned in columns.
+
+Program File: Practical_17.c
